@@ -2,7 +2,7 @@
   "name": "taxonomy",
   "version": "0.2.0",
   "engines": {
-    "node": "23.x"
+    "node": "21.x"
   },
   "private": true,
   "author": {
