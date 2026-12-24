@@ -71,7 +71,7 @@
     "date-fns": "^2.29.3",
     "lucide-react": "^0.92.0",
     "next": "13.3.2-canary.13",
-    "next-auth": "4.22.1",
+    "next-auth": "4.24.15",
     "next-contentlayer": "^0.3.1",
     "next-themes": "^0.2.1",
     "nodemailer": "^6.9.1",
@@ -121,5 +121,6 @@
     "tailwindcss": "^3.3.1",
     "typescript": "4.7.4",
     "unist-util-visit": "^4.1.2"
-  }
+  },
+  "packageManager": "pnpm@8.15.9+sha512.499434c9d8fdd1a2794ebf4552b3b25c0a633abcee5bb15e7b5de90f32f47b513aca98cd5cfd001c31f0db454bc3804edccd578501e4ca293a6816166bbd9f81"
 }
